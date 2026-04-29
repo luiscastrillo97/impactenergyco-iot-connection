@@ -19,7 +19,7 @@
 // Setup to connect ESP32 to WiFi and MQTT Server
 const char* WIFI_SSID = <YOUR SSID>;
 const char* WIFI_PASSWORD = <YOUR PASSWORD>;
-const char* IP_BROKER = "iot.impact-energy.co";
+const char* IP_BROKER = "iot-impact.anh.gov.co";
 const int PORT = 1883;
 const char* MQTT_USER = <YOUR DEVICE ACCESS TOKEN>; // DEVICE ACCESS TOKEN
 const char* MQTT_PASSWORD = "";

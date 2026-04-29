@@ -19,7 +19,7 @@
 // Setup to connect ESP32 to WiFi and MQTT Server
 const char* WIFI_SSID = <YOUR SSID>;
 const char* WIFI_PASSWORD = <YOUR PASSWORD>;
-const char* IP_SERVER = "iot.impact-energy.co:8080"; // Ej: "tb.mi-dominio.com" o "IP:PUERTO" (192.168.2.10:8080)
+const char* IP_SERVER = "iot-impact.anh.gov.co:8080"; // Ej: "tb.mi-dominio.com" o "IP:PUERTO" (192.168.2.10:8080)
 const char* ACCESS_TOKEN = <YOUR DEVICE ACCESS TOKEN>; // DEVICE ACCESS TOKEN
 
 // BME280 Setup
